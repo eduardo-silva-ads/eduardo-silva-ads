@@ -1,1 +1,1 @@
-Olá! Sou o Carlos Eduardo, tecnólogo em ADS. Depois de 4 anos trabalhando com redes FTTH, estou migrando para desenvolvimento com Java e web. Aqui registro minha jornada até a primeira vaga em TI: cursos, projetos e o que aprendo a cada semana.
+Olá! Sou o Carlos Eduardo, tecnólogo em ADS. Depois de 4 anos trabalhando com redes FTTH, estou migrando para desenvolvimento de software. Aqui registro minha jornada até a primeira vaga em TI: estudos, projetos e o que aprendo a cada semana, enquanto descubro a área da programação em que mais me destaco.
